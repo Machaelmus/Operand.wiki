@@ -32,7 +32,10 @@
     * I can click on a clearly defined `New Discussion` button
       * So that I can create a new discussion among users on the site 
 ## Reading
-
+* As an authenticated user, I should be able to read any discussion on the website
+  * While on the `/topics/discussions` page:
+    * I can select any discussion and view the prompt as well as the replies
+      * So that I can interact with the post or reply to it
 ## Updating
 
 ## Removing
