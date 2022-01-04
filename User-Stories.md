@@ -27,34 +27,45 @@
       * So that I can test the site without entering credentials.
 # Discussions
 ## Creating
-* As an authenticated user, I should be able to create a new discussion
+* As a registered and authenticated user, I should be able to create a new discussion
   * While on the `/topics/discussions` page:
     * I can click on a clearly defined `New Discussion` button
       * So that I can create a new discussion among users on the site 
 ## Reading
-* As an authenticated user, I should be able to read any discussion on the website
+* As a registered and authenticated user, I should be able to read any discussion on the website
   * While on the `/topics/discussions` page:
     * I can select any discussion and view the prompt as well as the replies
       * So that I can interact with the post or reply to it
 ## Updating
-* As an authenticated user, I should be able to update any discussion that I've made on the website
+* As a registered and authenticated user, I should be able to update any discussion that I've made on the website
   * While on the `/topics/discussions/:id` page:
     * I can click a clearly defined `Edit Post` button
       * So that I can update my post
 
 ## Removing
-* As an authenticated user, I should be able to remove any discussion that I've created on the website
+* As a registered and authenticated user, I should be able to remove any discussion that I've created on the website
   * While on the `/topics/discussions/:id` page:
     * I can click on a clearly defined `Remove Post` Button
       * So that I can remove my post entirely from the website
 # Replies
+## Create
 
+## Read
+
+## Update
+
+## Remove
 # Saves
+## Create
 
+## Read
+
+## Remove
 # Courses
-
+## Read
 # Topics
-
+## Read
 # Lessons
-
+## Read
 # Questions
+## Read
