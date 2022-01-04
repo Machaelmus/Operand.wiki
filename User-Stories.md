@@ -37,5 +37,9 @@
     * I can select any discussion and view the prompt as well as the replies
       * So that I can interact with the post or reply to it
 ## Updating
+* As an authenticated user, I should be able to update any discussion that I've made on the website
+  * While on the `/topics/discussions/:id` page:
+    * I can click a clearly defined `Edit Post` button
+      * So that I can update my post or remove it entirely
 
 ## Removing
