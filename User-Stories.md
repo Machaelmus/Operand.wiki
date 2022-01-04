@@ -80,6 +80,10 @@
     * I can click a clearly defined `Bookmarked` button
       * So that I can read any posts or replies that I've saved 
 ## Remove
+* As a registered and authenticated user, I should be able to remove saves that I've made across the site
+  * While on the `/profile/:id` page:
+    * I can click a clearly defined `Trash bin` icon
+      * To remove any previously saved posts or replies
 # Courses
 ## Read
 # Topics
