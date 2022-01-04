@@ -28,6 +28,9 @@
 # Discussions
 ## Creating
 * As an authenticated user, I should be able to create a new discussion
+  * While on the `/topics/discussions` page:
+    * I can click on a clearly defined `New Discussion` button
+      * So that I can create a new discussion among users on the site 
 ## Reading
 
 ## Updating
