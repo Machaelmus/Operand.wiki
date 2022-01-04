@@ -86,12 +86,21 @@
       * To remove any previously saved posts or replies
 # Courses
 ## Read
-  * As a registered and authenticated user, I should be able to read information about any course
-    * While on the `/courses` page:
-      * I can select any course to view more information about it and the topics inside
+* As a registered and authenticated user, I should be able to read information about any course
+  * While on the `/courses` page:
+    * I can select any course to view more information about it and the topics inside
 # Topics
 ## Read
+* As a registered and authenticated user, I should be able to read information about any topic
+  * While on the `/courses/:id` page:
+    * I can select any topic in that course to view more information about it and the lessons inside
 # Lessons
 ## Read
+* As a registered and authenticated user, I should be able to read information about any lesson
+  * While on the `/courses/:id/lessons` page:
+    * I can select any lesson in that topic to view more information about it and learn the principles inside
 # Questions
 ## Read
+* As a registered and authenticated user, I should be able to read information about all questions in a lesson
+  * While on the `/courses/lessons/quiz/:id` page:
+    * I can read and learn about the topic / lesson that I've selected
