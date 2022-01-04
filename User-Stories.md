@@ -70,9 +70,15 @@
       * So that I can remove the reply I made
 # Saves
 ## Create
-
+* As a registered and authenticated user, I should be able to save both posts and replies to view later
+  * While on either the `/topics/discussions` or the `/topics/discussions/:id` pages:
+    * I can click a clearly defined `Bookmark` icon
+      * So that I can save the post or reply to view at later time
 ## Read
-
+* As a registered and authenticated user, I should be able to read saves that I've made across the site
+  * While on the `/profile/:id` page:
+    * I can click a clearly defined `Bookmarked` button
+      * So that I can read any posts or replies that I've saved 
 ## Remove
 # Courses
 ## Read
