@@ -47,3 +47,14 @@
   * While on the `/topics/discussions/:id` page:
     * I can click on a clearly defined `Remove Post` Button
       * So that I can remove my post entirely from the website
+# Replies
+
+# Saves
+
+# Courses
+
+# Topics
+
+# Lessons
+
+# Questions
