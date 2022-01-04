@@ -57,7 +57,7 @@
 * As a registered and authenticated user, I should be able to read any reply to any discussion on the website
   * While on the `/topics/discussions` page:
     * I can select any discussion that's been made
-      * So that I can view all replies made to posts
+      * So that I can view all replies to that post
 ## Update
 * As a registered and authenticated user, I should be able to update any reply that I've made to a discussion on the website
   * While on the `/topics/discussions/:id` page:
