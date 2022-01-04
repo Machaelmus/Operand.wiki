@@ -1,1 +1,1 @@
-[![Schema](https://github.com/Machaelmus/Operand/blob/main/documentation/MathCourseDatabaseSchema.PNG)]
+![Schema](https://github.com/Machaelmus/Operand/blob/main/documentation/MathCourseDatabaseSchema.PNG)
