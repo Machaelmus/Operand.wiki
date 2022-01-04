@@ -40,6 +40,10 @@
 * As an authenticated user, I should be able to update any discussion that I've made on the website
   * While on the `/topics/discussions/:id` page:
     * I can click a clearly defined `Edit Post` button
-      * So that I can update my post or remove it entirely
+      * So that I can update my post
 
 ## Removing
+* As an authenticated user, I should be able to remove any discussion that I've created on the website
+  * While on the `/topics/discussions/:id` page:
+    * I can click on a clearly defined `Remove Post` Button
+      * So that I can remove my post entirely from the website
