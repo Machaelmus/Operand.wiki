@@ -86,6 +86,9 @@
       * To remove any previously saved posts or replies
 # Courses
 ## Read
+  * As a registered and authenticated user, I should be able to read information about any course
+    * While on the `/courses` page:
+      * I can select any course to view more information about it and the topics inside
 # Topics
 ## Read
 # Lessons
