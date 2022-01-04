@@ -64,6 +64,10 @@
     * I can click a clearly defined `Edit Reply` button
       * So that I can update the reply that I have made
 ## Remove
+* As a registered and authenticated user, I should be able to remove any reply that I've made
+  * While on the `/topics/discussions/:id` page: 
+    * I can click a clearly defined `Remove Reply` button
+      * So that I can remove the reply I made
 # Saves
 ## Create
 
