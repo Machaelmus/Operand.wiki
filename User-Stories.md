@@ -52,7 +52,7 @@
 * As a registered and authenticated user, I should be able to create a reply to any discussion on the website
   * While on the `/topics/discussions/:id` page:
     * I can click a clearly defined `Reply` button
-      * So that I can create a reply to that discussion
+      * So that I can send a reply to that discussion for other users to see and react to
 ## Read
 
 ## Update
