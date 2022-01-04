@@ -52,9 +52,12 @@
 * As a registered and authenticated user, I should be able to create a reply to any discussion on the website
   * While on the `/topics/discussions/:id` page:
     * I can click a clearly defined `Reply` button
-      * So that I can send a reply to that discussion for other users to see and react to
+      * So that I can reply to that discussion 
 ## Read
-
+* As a registered and authenticated user, I should be able to read any reply to any discussion on the website
+  * While on the `/topics/discussions` page:
+    * I can select any discussion that's been made
+      * So that I can view all replies made to posts
 ## Update
 
 ## Remove
